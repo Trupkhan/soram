@@ -1,0 +1,7 @@
+cd /home/kimi/sorawm-app
+git init
+git add.
+git commit -m "Sora Watermark Remover - Deploy to Render"
+git branch -M main
+git remote add origin https://github.com/Trupkhan/soram.git
+git push -u origin main
